@@ -11,7 +11,7 @@ public class ColorController {
     @GetMapping(value = "/red", produces = MediaType.TEXT_HTML_VALUE)
     @ResponseBody
     public String redPage() {
-        return page("Red", "#ff5555");
+        return page("Red", "#000000");
     }
 
     @GetMapping(value = "/green", produces = MediaType.TEXT_HTML_VALUE)
