@@ -4,7 +4,7 @@ This folder contains everything needed to **learn, teach, and execute** a Java r
 
 ---
 
-## 📚 What's Included
+## 📚 What's Included: Very imp
 
 ### 1. **TEACHING_GUIDE.md** ← **START HERE**
 **For:** Anyone new to DevOps, Java, or this project
